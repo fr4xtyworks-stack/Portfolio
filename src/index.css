@@ -190,3 +190,11 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* Keep anchor headings below the fixed navigation. */
+section[id] { scroll-margin-top: 88px; }
+@media (max-width: 767px) { body { padding-bottom: 82px; } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

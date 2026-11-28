@@ -191,6 +191,49 @@ export const portfolioData: SiteConfig = {
       "detail": "50+ recurring creators and agency partners"
     }
   ],
+  "packages": [
+    {
+      "number": "01",
+      "name": "SINGLE PROJECT",
+      "tagline": "One-off edits, quoted per brief",
+      "features": [
+        "Reels, Shorts & YouTube videos",
+        "Commercials & UGC video ads",
+        "Color grade, sound design & 4K master",
+        "Scope, revisions & deadline agreed per brief"
+      ],
+      "ctaLabel": "GET A PER-VIDEO QUOTE",
+      "highlight": false
+    },
+    {
+      "number": "02",
+      "name": "MONTHLY STARTER",
+      "tagline": "4 reels every month",
+      "badge": "FOR CREATORS & CAFES",
+      "features": [
+        "4 high-retention reels per month",
+        "Hooks, captions & sound design",
+        "Delivery schedule agreed together",
+        "A consistent editing style across your content"
+      ],
+      "ctaLabel": "BUILD MY MONTHLY PLAN",
+      "highlight": false
+    },
+    {
+      "number": "03",
+      "name": "MONTHLY RETAINER",
+      "tagline": "8+ reels, ads & promos monthly",
+      "badge": "BEST FOR BRANDS",
+      "features": [
+        "A monthly editing plan built around your footage",
+        "Reels, ad creatives & commercial cuts",
+        "Delivery schedule matched to your content calendar",
+        "Direct communication on WhatsApp"
+      ],
+      "ctaLabel": "GET A RETAINER QUOTE",
+      "highlight": true
+    }
+  ],
   "testimonials": [
     {
       "id": "t-1",

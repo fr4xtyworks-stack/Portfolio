@@ -98,7 +98,7 @@ export const ResultsSection: React.FC = () => {
         <div>
           <ScrollReveal direction="down">
             <span className="font-mono text-xs text-[#E63E26] tracking-widest uppercase block mb-1.5 sm:mb-2 font-bold">
-              05 / RESULTS & RETENTION
+              06 / RESULTS & RETENTION
             </span>
           </ScrollReveal>
           <ScrollReveal delay={0.1}>

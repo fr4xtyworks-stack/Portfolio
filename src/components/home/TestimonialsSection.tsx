@@ -26,7 +26,7 @@ export const TestimonialsSection: React.FC = () => {
           <ScrollReveal direction="down">
             <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-1 sm:py-1.5 bg-[#0D0D0D] text-white rounded-full text-[11px] sm:text-xs font-mono mb-2 sm:mb-3">
               <MessageSquare className="w-3.5 h-3.5 text-[#E63E26]" />
-              <span>06 / CLIENT VOICES & RESULTS</span>
+              <span>07 / CLIENT VOICES & RESULTS</span>
             </div>
           </ScrollReveal>
           <ScrollReveal delay={0.1}>

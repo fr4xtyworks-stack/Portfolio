@@ -82,6 +82,16 @@ export interface MetricItem {
   detail?: string;
 }
 
+export interface PackageItem {
+  number: string;
+  name: string;
+  tagline: string;
+  badge?: string;
+  features: string[];
+  ctaLabel: string;
+  highlight?: boolean;
+}
+
 export interface TestimonialItem {
   id: string;
   quote?: string;
@@ -138,6 +148,7 @@ export interface SiteConfig {
   process: ProcessStep[];
   tools: ToolItem[];
   metrics: MetricItem[];
+  packages?: PackageItem[];
   testimonials: TestimonialItem[];
   projects: Project[];
 }
